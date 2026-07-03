@@ -1,0 +1,8 @@
+{
+  "name": "Computer Shop Inventory Management",
+  "description": "An advanced computer shop inventory management system with real-time stock alerts, live event monitoring, a POS checkout terminal, and a secure payment processing gateway.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
